@@ -1,0 +1,31 @@
+product_id,name,category,brand,price,rating,description,price_category
+1,wireless headphones,Electronics,Sony,89.99,4.5,Premium quality product with reliable performance.,Budget
+2,smart phone,Electronics,Samsung,599.99,4.2,great phone,Premium
+3,kitchen blender,Kitchen Appliances,Unknown,45.5,3.8,powerful blender,Budget
+4,running shoes,Footwear,Nike,79.99,4.6,Premium quality product with reliable performance.,Budget
+5,laptop computer,Electronics,Dell,1200.0,4.7,high performance,Luxury
+6,coffee maker,Kitchen Appliances,Philips,65.0,4.4,compact and fast,Budget
+7,sneakers,Footwear,Adidas,55.5,4.1,comfortable daily wear,Budget
+8,tablet,Electronics,Apple,450.0,4.8,premium tablet,Mid-range
+9,toaster,Kitchen Appliances,Breville,29.99,4.0,Premium quality product with reliable performance.,Budget
+10,smart watch,Electronics,Samsung,199.99,4.3,fitness tracker,Mid-range
+11,headphones,Electronics,Sony,85.0,4.4,noise cancelling,Budget
+12,blender,Kitchen Appliances,Unknown,89.99,4.4,Premium quality product with reliable performance.,Budget
+13,shoes,Footwear,Nike,89.99,4.4,Premium quality product with reliable performance.,Budget
+14,macbook,Electronics,Apple,1500.0,4.9,best laptop,Luxury
+15,toaster oven,Kitchen Appliances,Unknown,89.99,4.4,Premium quality product with reliable performance.,Budget
+16,wireless earbuds,Electronics,Unknown,89.99,4.4,Premium quality product with reliable performance.,Budget
+17,gym shoes,Footwear,Adidas,69.99,4.2,Premium quality product with reliable performance.,Budget
+18,android phone,Electronics,Samsung,450.0,4.1,Premium quality product with reliable performance.,Mid-range
+19,electric kettle,Kitchen Appliances,Philips,39.99,4.5,fast boiling,Budget
+20,notebook laptop,Electronics,Dell,1100.0,4.6,Premium quality product with reliable performance.,Luxury
+21,bluetooth speaker,Electronics,Sony,49.99,4.2,portable sound,Budget
+22,dishwasher,Kitchen Appliances,Whirlpool,899.99,4.3,large capacity,Premium
+23,hiking boots,Footwear,Merrell,129.99,4.7,durable outdoor,Mid-range
+24,smart tv,Electronics,Samsung,799.99,4.6,4k uhd,Premium
+25,coffee grinder,Kitchen Appliances,Unknown,35.5,4.0,Premium quality product with reliable performance.,Budget
+26,basketball shoes,Footwear,Nike,95.0,4.5,Premium quality product with reliable performance.,Budget
+27,tablet pro,Electronics,Apple,650.0,4.8,Premium quality product with reliable performance.,Premium
+28,hand mixer,Kitchen Appliances,Philips,29.99,3.9,versatile kitchen tool,Budget
+29,wireless mouse,Electronics,Logitech,25.99,4.4,ergonomic design,Budget
+30,running jacket,Clothing,Adidas,59.99,4.3,lightweight,Budget

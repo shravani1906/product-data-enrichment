@@ -1,0 +1,31 @@
+product_id,name,category,brand,price,rating,description
+1,Wireless Headphones,electronics,sony,89.99,4.5,
+2,Smart Phone,electronics,samsung,599.99,4.2,Great phone
+3,Kitchen Blender,kitchen,,45.5,3.8,Powerful blender
+4,Running Shoes,footwear,nike,79.99,4.6,
+5,Laptop Computer,electronics,dell,1200,4.7,High performance
+6,Coffee Maker,kitchen,philips,65,,Compact and fast
+7,Sneakers,footwear,adidas,55.5,4.1,Comfortable daily wear
+8,Tablet,electronics,apple,450,4.8,Premium tablet
+9,Toaster,kitchen,breville,29.99,4,
+10,Smart Watch,electronics,samsung,199.99,4.3,Fitness tracker
+11,Headphones,electronics,sony,85,,Noise cancelling
+12,Blender,kitchen,,,,
+13,Shoes,footwear,nike,89.99,4.4,
+14,Macbook,electronics,apple,1500,4.9,Best laptop
+15,Toaster Oven,kitchen,,,,
+16,Wireless Earbuds,electronics,,,,
+17,Gym Shoes,footwear,adidas,69.99,4.2,
+18,Android Phone,electronics,samsung,450,4.1,
+19,Electric Kettle,kitchen,philips,39.99,4.5,Fast boiling
+20,Notebook Laptop,electronics,dell,1100,4.6,
+21,Bluetooth Speaker,electronics,sony,49.99,4.2,Portable sound
+22,Dishwasher,kitchen,whirlpool,899.99,4.3,Large capacity
+23,Hiking Boots,footwear,merrell,129.99,4.7,Durable outdoor
+24,Smart Tv,electronics,samsung,799.99,4.6,4k uhd
+25,Coffee Grinder,kitchen,,35.5,4,
+26,Basketball Shoes,footwear,nike,95,4.5,
+27,Tablet Pro,electronics,apple,650,4.8,
+28,Hand Mixer,kitchen,philips,29.99,3.9,Versatile kitchen tool
+29,Wireless Mouse,electronics,logitech,25.99,4.4,Ergonomic design
+30,Running Jacket,clothing,adidas,59.99,4.3,Lightweight
